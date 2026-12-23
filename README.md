@@ -236,7 +236,7 @@ La documentation Swagger est servie sur `http://localhost:3001/docs` (depuis la 
 - **Actualisation par `router.refresh()`.** Plus simple que des WebSockets et suffisant pour une mesure toutes les dix secondes.
 - **Limiteur de connexion par adresse e-mail.** Toutes les requêtes arrivent du serveur Next.js ; un compteur par IP bloquerait tout le monde d'un coup.
 
-Le détail et les réponses aux questions d'oral sont dans [`docs/EXPLICATIONS.md`](docs/EXPLICATIONS.md).
+La conception détaillée (architecture, sécurité, simulateur, déploiement) est dans [`docs/CONCEPTION.md`](docs/CONCEPTION.md).
 
 ---
 
