@@ -146,7 +146,7 @@ cloudops-manager/
 
 ## 🚀 Installation et lancement
 
-### Avec Docker (recommandé)
+### Avec Docker 
 
 Prérequis : Docker et Docker Compose.
 
