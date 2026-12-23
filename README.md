@@ -1,6 +1,6 @@
 # CloudOps Manager
 
-Mini-console d’administration d’infrastructure : projets, équipes, serveurs, applications, monitoring CPU/RAM simulé, alertes et dashboard. Mini projet CIM 2026-2027.
+Mini-console d’administration d’infrastructure : projets, équipes, serveurs, applications, monitoring CPU/RAM simulé, alertes et dashboard.
 
 | Partie | Technologies |
 |---|---|
