@@ -1,0 +1,24 @@
+name: CI
+on: [push, pull_request]
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tests unitaires du backend
+        run: cd backend && npm ci && npm test
+      - name: Construire et démarrer les conteneurs
+        run: |
+          cp .env.example .env
+          docker compose up -d --build --wait
+      - name: Tests de l'API
+        run: node scripts/smoke-test.mjs
+      - name: Vérifier que le site répond
+        run: curl --fail --retry 10 --retry-delay 3 --retry-all-errors http://localhost:3000/login
+      - name: Journaux en cas d'échec
+        if: failure()
+        run: docker compose logs
