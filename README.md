@@ -252,8 +252,7 @@ La conception détaillée (architecture, sécurité, simulateur, déploiement) e
 
 ---
 
-## 👩‍💻 Auteure
+## 👩‍💻 
 
-**Chaima Baraket** — Mini projet CIM, 2026-2027
 
 🔗 [GitHub : @ichaima](https://github.com/ichaima) · [LinkedIn](https://www.linkedin.com/in/chaimabaraket/)
